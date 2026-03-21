@@ -37,6 +37,9 @@ dependencies {
 
     implementation("org.xerial:sqlite-jdbc:3.51.2.0")
     implementation("org.hibernate.orm:hibernate-community-dialects")
+
+    // Springdoc OpenAPI + Swagger UI
+    implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:2.8.0")  // ou pegue a mais recente em 2026 (2.8.x ou 2.9.x)
 }
 
 tasks.withType<Test> {

@@ -34,6 +34,9 @@ dependencies {
     testImplementation("org.springframework.boot:spring-boot-starter-data-jpa-test")
     testImplementation("org.springframework.boot:spring-boot-starter-webmvc-test")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
+
+    implementation("org.xerial:sqlite-jdbc:3.51.2.0")
+    implementation("org.hibernate.orm:hibernate-community-dialects")
 }
 
 tasks.withType<Test> {

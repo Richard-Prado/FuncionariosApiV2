@@ -13,7 +13,7 @@ public class OpenApiConfig {
         return new OpenAPI().info(new Info()
                 .title("Funcionários API - V2")
                 .version("2.0")
-                .description("API de gerenciamento de funcionários com Spring Boot 4 + PostgreSQL")
+                .description("API de gerenciamento de funcionários com Spring Boot 4 + SQLite")
                 .contact(new Contact().name("Richard").email("richardprado917@gmail.com")));
     }
 }

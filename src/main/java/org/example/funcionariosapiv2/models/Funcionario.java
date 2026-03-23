@@ -10,6 +10,7 @@ import java.math.BigDecimal;
 @AllArgsConstructor
 @Builder
 @Entity
+@Getter @Setter
 public class Funcionario {
     @Id
     @GeneratedValue (strategy = GenerationType.IDENTITY)

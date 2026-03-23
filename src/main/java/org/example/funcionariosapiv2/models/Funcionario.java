@@ -3,6 +3,8 @@ package org.example.funcionariosapiv2.models;
 import jakarta.persistence.*;
 import lombok.*;
 
+import java.math.BigDecimal;
+
 @Table(name = "funcionarios")
 @NoArgsConstructor
 @AllArgsConstructor
@@ -15,6 +17,6 @@ public class Funcionario {
 
     private String nome;
     private String cargo;
-    private String salario;
+    private BigDecimal salario;
     private String email;
 }
